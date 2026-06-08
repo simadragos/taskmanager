@@ -5,4 +5,3 @@ __pycache__/
 tasks.db
 .env
 frontend/node_modules/
-frontend/dist/
